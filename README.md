@@ -28,7 +28,7 @@
 Note: the HTML and CSS were used to allow the use of Java Processing and to display the results on a canvas.
 
 
-## Features ands Classes
+## Features and Classes
 
 
 
