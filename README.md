@@ -14,7 +14,6 @@
     <li><a href="#project-overview">Project Overview</a></li>
     <li><a href="#features-and-classes">Features and Classes</a></li>
     <li><a href="#lessons">Lessons</a></li>
-    <li><a href="#built-with">Built With</a></li>
     <li><a href="#acknowledgements">Acknowledgements</a></li>
   </ol>
 </details>
