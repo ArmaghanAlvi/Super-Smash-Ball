@@ -59,7 +59,7 @@ It uses many other functions to support these scenes and their puproses.
 
 
 ## Lessons
-This project helped me learn much of the logic for dealing with Java, and object oriented programming in general. It also taught me how to approach a completely
+This project helped me learn much of the logic for dealing with Java, as well as object oriented programming in general. It also taught me how to approach a completely
 different type of program than the python game I'd made earlier that year.
 
 
