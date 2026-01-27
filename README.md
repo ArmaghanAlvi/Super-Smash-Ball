@@ -53,7 +53,7 @@ It uses many other functions to support these scenes and their puproses.
 
 `Sprite` class: allows the creation and manipulation of Sprite (player) objects. Manages things like the displying of the Sprite objects and updating of the objects' positions, which includes all of the game's physics (gravity, air resistence, friction).
 
-`Platform` class: allows te creation and mainuplation of Platform objects - these objects make up each of the different levels, and are created at the beginning, when the program starts
+`Platform` class: allows the creation and mainuplation of Platform objects - these objects make up each of the different levels, and are created at the beginning, when the program starts
 
 
 
